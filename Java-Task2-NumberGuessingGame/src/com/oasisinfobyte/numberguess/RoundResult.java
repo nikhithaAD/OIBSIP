@@ -1,9 +1,6 @@
 package com.oasisinfobyte.numberguess;
 
-/**
- * Immutable record of a single completed round, used to populate the
- * score history table shown in the UI.
- */
+
 public class RoundResult {
     private final int roundNumber;
     private final boolean won;

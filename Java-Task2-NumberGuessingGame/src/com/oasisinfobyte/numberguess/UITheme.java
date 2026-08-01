@@ -7,13 +7,10 @@ import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 import java.awt.geom.RoundRectangle2D;
 
-/**
- * Central place for the app's color palette, fonts, and small reusable
- * Swing components so every screen shares one consistent, branded look.
- */
+
 public final class UITheme {
 
-    // ---- Brand palette -------------------------------------------------
+    
     public static final Color NAVY_DARK   = new Color(13, 20, 38);
     public static final Color NAVY_MID    = new Color(21, 32, 58);
     public static final Color NAVY_LIGHT  = new Color(32, 46, 78);
@@ -36,7 +33,7 @@ public final class UITheme {
 
     private UITheme() {}
 
-    /** A panel painted with a smooth diagonal navy gradient, used as the app background. */
+    
     public static class GradientPanel extends JPanel {
         private final Color top;
         private final Color bottom;
@@ -59,7 +56,7 @@ public final class UITheme {
         }
     }
 
-    /** A card-style panel with rounded corners and a subtle border, floated over the gradient background. */
+    
     public static class RoundedCard extends JPanel {
         private final int arc;
 
@@ -82,7 +79,7 @@ public final class UITheme {
         }
     }
 
-    /** A flat, rounded, hover-aware button used for all primary/secondary actions. */
+    
     public static class RoundedButton extends JButton {
         private Color base;
         private final Color hover;
@@ -126,7 +123,7 @@ public final class UITheme {
         }
     }
 
-    /** A rounded, dark-themed text field consistent with the brand look. */
+   
     public static class RoundedTextField extends JTextField {
         public RoundedTextField(int columns) {
             super(columns);

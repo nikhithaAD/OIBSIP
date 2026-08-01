@@ -6,11 +6,7 @@ import java.awt.*;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Main application window. Uses a CardLayout to move the player between
- * the difficulty-selection screen and the active gameplay screen, while
- * a persistent sidebar tracks score history across rounds.
- */
+
 public class GameFrame extends JFrame {
 
     private static final String CARD_DIFFICULTY = "difficulty";
@@ -24,7 +20,7 @@ public class GameFrame extends JFrame {
     private final CardLayout cardLayout = new CardLayout();
     private final JPanel cardHolder = new JPanel();
 
-    // Game screen widgets (fields so listeners/helpers can update them)
+    
     private JLabel targetRangeLabel;
     private JLabel difficultyBadge;
     private JLabel attemptsLabel;
@@ -65,9 +61,7 @@ public class GameFrame extends JFrame {
         root.add(centerSplit, BorderLayout.CENTER);
     }
 
-    // ---------------------------------------------------------------
-    // Top bar
-    // ---------------------------------------------------------------
+    
     private JComponent buildTopBar() {
         JPanel bar = new JPanel(new BorderLayout());
         bar.setOpaque(false);
@@ -85,11 +79,7 @@ public class GameFrame extends JFrame {
         bar.add(welcome, BorderLayout.EAST);
         return bar;
     }
-
-    // ---------------------------------------------------------------
-    // Difficulty selection card
-    // ---------------------------------------------------------------
-    private JComponent buildDifficultyCard() {
+   private JComponent buildDifficultyCard() {
         JPanel wrap = new JPanel(new GridBagLayout());
         wrap.setOpaque(false);
 
@@ -156,9 +146,7 @@ public class GameFrame extends JFrame {
         return row;
     }
 
-    // ---------------------------------------------------------------
-    // Gameplay card
-    // ---------------------------------------------------------------
+    
     private JComponent buildGameCard() {
         JPanel wrap = new JPanel(new GridBagLayout());
         wrap.setOpaque(false);
@@ -233,9 +221,7 @@ public class GameFrame extends JFrame {
         return wrap;
     }
 
-    // ---------------------------------------------------------------
-    // Sidebar: live score history
-    // ---------------------------------------------------------------
+   
     private JComponent buildSidebar() {
         UITheme.RoundedCard sidebar = new UITheme.RoundedCard(20);
         sidebar.setLayout(new BorderLayout());
@@ -294,9 +280,7 @@ public class GameFrame extends JFrame {
         }
     }
 
-    // ---------------------------------------------------------------
-    // Game flow
-    // ---------------------------------------------------------------
+   
     private void startRound(GameEngine.Difficulty difficulty) {
         roundNumber++;
         engine.startNewRound(difficulty);

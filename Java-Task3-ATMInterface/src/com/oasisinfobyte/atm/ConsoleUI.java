@@ -1,11 +1,5 @@
 package com.oasisinfobyte.atm;
 
-/**
- * Small helper for a clean, branded console appearance: colored text and
- * box-drawing borders. Falls back gracefully — if a terminal doesn't
- * support ANSI colors, the escape codes are simply invisible/ignored on
- * most modern terminals (Windows Terminal, VS Code, IntelliJ all support them).
- */
 public final class ConsoleUI {
 
     public static final String RESET   = "\u001B[0m";

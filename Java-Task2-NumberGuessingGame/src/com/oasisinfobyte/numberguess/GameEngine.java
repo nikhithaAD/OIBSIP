@@ -2,12 +2,6 @@ package com.oasisinfobyte.numberguess;
 
 import java.util.Random;
 
-/**
- * Core game logic for the Number Guessing Game.
- * Handles random number generation, guess evaluation, and attempt tracking.
- * Kept fully separate from the UI layer so the logic can be tested or
- * reused independently of Swing.
- */
 public class GameEngine {
 
     public enum Difficulty {

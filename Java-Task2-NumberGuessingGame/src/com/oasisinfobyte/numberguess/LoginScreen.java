@@ -4,10 +4,7 @@ import javax.swing.*;
 import javax.swing.border.EmptyBorder;
 import java.awt.*;
 
-/**
- * Branded landing/login screen shown when the app launches.
- * Collects the player's name, then hands off to the main game window.
- */
+
 public class LoginScreen extends JFrame {
 
     public LoginScreen() {
@@ -21,7 +18,6 @@ public class LoginScreen extends JFrame {
         background.setLayout(new GridBagLayout());
         setContentPane(background);
 
-        // ---- Brand header (top) ----
         JPanel brandPanel = new JPanel();
         brandPanel.setOpaque(false);
         brandPanel.setLayout(new BoxLayout(brandPanel, BoxLayout.Y_AXIS));
@@ -40,7 +36,6 @@ public class LoginScreen extends JFrame {
         brandPanel.add(Box.createVerticalStrut(6));
         brandPanel.add(taglineLabel);
 
-        // ---- Login card (center) ----
         UITheme.RoundedCard card = new UITheme.RoundedCard(22);
         card.setLayout(new GridBagLayout());
         card.setPreferredSize(new Dimension(430, 340));
@@ -99,13 +94,13 @@ public class LoginScreen extends JFrame {
         cc.insets = new Insets(14, 0, 0, 0);
         card.add(startButton, cc);
 
-        // ---- Footer ----
+        
         JLabel footerLabel = new JLabel("OIBSIP  \u2022  Task 2: Number Guessing Game  \u2022  Built in Java Swing");
         footerLabel.setFont(UITheme.FONT_SUBTITLE);
         footerLabel.setForeground(UITheme.TEXT_MUTED);
         footerLabel.setHorizontalAlignment(SwingConstants.CENTER);
 
-        // ---- Assemble with GridBagLayout so everything centers nicely ----
+       
         GridBagConstraints outer = new GridBagConstraints();
         outer.gridx = 0;
         outer.weightx = 1;

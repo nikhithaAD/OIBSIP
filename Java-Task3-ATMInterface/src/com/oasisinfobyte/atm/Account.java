@@ -3,13 +3,6 @@ package com.oasisinfobyte.atm;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-
-/**
- * Represents a single bank account. Fields are private with controlled
- * access through methods (encapsulation) — balance can only ever change
- * through deposit()/withdraw(), never set directly, so every change is
- * guaranteed to be logged as a Transaction.
- */
 public class Account {
 
     private final String accountId;
@@ -33,7 +26,7 @@ public class Account {
     public String getHolderName() { return holderName; }
     public double getBalance() { return balance; }
 
-    /** Read-only view of the transaction history, newest first is handled by the caller. */
+   
     public List<Transaction> getHistory() {
         return Collections.unmodifiableList(history);
     }
@@ -43,7 +36,7 @@ public class Account {
         history.add(new Transaction(Transaction.Type.DEPOSIT, amount, description));
     }
 
-    /** Returns true if the withdrawal succeeded, false if funds were insufficient. */
+    
     public boolean withdraw(double amount, String description) {
         if (amount > balance) return false;
         balance -= amount;

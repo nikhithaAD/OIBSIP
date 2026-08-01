@@ -3,12 +3,7 @@ package com.oasisinfobyte.atm;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Drives the user-facing session: login (max 3 attempts), then the main
- * menu loop (transaction history, withdraw, deposit, transfer, quit).
- * Delegates all data operations to Bank/Account so this class only
- * handles console I/O and menu flow.
- */
+
 public class ATM {
 
     private static final int MAX_LOGIN_ATTEMPTS = 3;
@@ -21,13 +16,6 @@ public class ATM {
         this.scanner = scanner;
     }
 
-    /**
-     * Reads a line of input safely. If the input stream is unexpectedly
-     * closed or interrupted (which can happen in some terminal setups,
-     * e.g. clicking inside a Windows terminal while it's running), this
-     * exits the program cleanly with a friendly message instead of
-     * throwing NoSuchElementException.
-     */
     private String safeReadLine() {
         if (!scanner.hasNextLine()) {
             System.out.println();
@@ -38,7 +26,7 @@ public class ATM {
         return scanner.nextLine().trim();
     }
 
-    /** Runs the full login-then-menu session. Returns when the user logs out or is locked out. */
+    
     public void start() {
         ConsoleUI.printBanner();
         Account account = login();
